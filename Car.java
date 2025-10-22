@@ -74,4 +74,14 @@ public class Car {
     public void setRegistrationNumber(String registrationNumber) {
         this.registrationNumber = registrationNumber;
     }
+
+
+    public int getYearOfManufacture() {
+        throw new UnsupportedOperationException("Unimplemented method 'getYearOfManufacture'");
+    }
+
+
+    public int getCarByBrendAndYearOperational() {
+        throw new UnsupportedOperationException("Unimplemented method 'getCarByBrendAndYearOperational'");
+    }
 }
