@@ -1,0 +1,29 @@
+[33mcommit 77131310a7a77796bb8520814ff6b65742930c13[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfuture/devices[m[33m)[m
+Author: Гаврилин Александр Александрович ИП-514 <zirkatop@yandex.ru>
+Date:   Wed Oct 29 23:57:16 2025 +0700
+
+    lab7
+
+[33mcommit 901767ef010110e347f4e61c53413e3cadf6a80e[m[33m ([m[1;31morigin/feature/car[m[33m, [m[1;32mfeature/car[m[33m)[m
+Author: Гаврилин Александр Александрович ИП-514 <zirkatop@yandex.ru>
+Date:   Wed Oct 22 18:56:26 2025 +0700
+
+    Добавлен метод getCarByBrendAndYearOperational
+
+[33mcommit 9c86f3c66d2904419c753266085c6d8572797383[m
+Author: Гаврилин Александр Александрович ИП-514 <zirkatop@yandex.ru>
+Date:   Wed Oct 22 18:37:28 2025 +0700
+
+    Добавлен метод  getCarByBrend
+
+[33mcommit 65b1320c4383046a880f824c56c3851137b71463[m
+Author: Гаврилин Александр Александрович ИП-514 <zirkatop@yandex.ru>
+Date:   Wed Oct 22 17:40:36 2025 +0700
+
+    Добавлен класс Car
+
+[33mcommit 461430b347db5148b068e7b056d32ad71daceb2e[m[33m ([m[1;31morigin/main[m[33m, [m[1;32mmain[m[33m)[m
+Author: Гаврилин Александр Александрович ИП-514 <zirkatop@yandex.ru>
+Date:   Tue Oct 21 18:31:17 2025 +0700
+
+    Initial commit
