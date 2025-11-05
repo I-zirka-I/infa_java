@@ -1,0 +1,20 @@
+import java.util.LinkedList;
+
+public class Cache<T> {
+    private final int n;
+    private final LinkedList<T> items;
+
+    public Cache(int n) {
+        this.n = n;
+        this.items = new LinkedList<>();
+
+    }
+
+    public void add(T item) {
+        if (items.size() >= n){
+            items.removeFirst(); 
+        items.addLast(item);
+        }
+    }
+
+}
